@@ -1,3 +1,5 @@
+// Trabajo final Emanuel Buczek
+
 const menuToggle = document.querySelector(".menu-toggle");
 const navMenu = document.querySelector(".nav-menu");
 const navLinks = document.querySelectorAll(".nav-menu a");
